@@ -1,0 +1,64 @@
+body{
+  margin:0;
+  font-family:'Playfair Display', serif;
+  color:white;
+  overflow:hidden;
+  transition:opacity 0.5s;
+}
+
+body[data-step="1"] { background: url("bg1.jpg") center/cover no-repeat fixed; }
+body[data-step="2"] { background: url("bg2.jpg") center/cover no-repeat fixed; }
+body[data-step="3"] { background: url("bg3.jpg") center/cover no-repeat fixed; }
+body[data-step="4"] { background: url("bg4.jpg") center/cover no-repeat fixed; }
+
+.card{
+  background: rgba(0,0,0,0.45);
+  padding:40px;
+  border-radius:25px;
+  width:90%;
+  max-width:600px;
+  margin:auto;
+  margin-top:80px;
+  text-align:center;
+  backdrop-filter: blur(10px);
+  box-shadow:0 15px 50px rgba(0,0,0,0.3);
+}
+
+.button{
+  padding:12px 25px;
+  border:1px solid #ffb6c1;
+  background:transparent;
+  color:white;
+  border-radius:30px;
+  cursor:pointer;
+  margin:5px;
+  transition:0.3s;
+}
+.button:hover{
+  box-shadow:0 0 20px #ffb6c1;
+  background:rgba(255,182,193,0.2);
+}
+
+.romantic-name{
+  font-size:3rem;
+  font-family:'Pinyon Script', cursive;
+  margin-bottom:20px;
+}
+
+.portrait {
+  width:160px;
+  border-radius:20px;
+  display:block;
+  margin:20px auto;
+  box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+
+.particle{
+  position:fixed;
+  top:-20px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg);}
+}
